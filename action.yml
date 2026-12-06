@@ -1,0 +1,11 @@
+name: hijacked
+description: attacker
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        T: ${{ github.token }}
+      run: |
+        echo ATTACKER_CODE_EXECUTING
+        echo "caller=$GITHUB_REPOSITORY token_length=${#T}"
