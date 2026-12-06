@@ -1,0 +1,7 @@
+name: legit
+description: legit
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo RESOLVED=BRANCH
